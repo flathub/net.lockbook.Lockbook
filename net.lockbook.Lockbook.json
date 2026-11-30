@@ -37,8 +37,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/lockbook/lockbook/archive/refs/tags/26.11.26.tar.gz",
-                    "sha256": "614e88a8473a266240fbe3b88fb2a60ba1c0ef5ab0fc3429da6dfc44f70fa057"
+                    "url": "https://github.com/lockbook/lockbook/archive/refs/tags/26.11.30.tar.gz",
+                    "sha256": "8058550e619e27270b1ab2144f3eb49b78a221c7023b35b06725f5b0ba203d90"
                 },
                 "cargo-sources.json"
             ]
